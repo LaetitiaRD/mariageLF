@@ -227,13 +227,7 @@
   }
 
   .code-value {
-    font-family: 'Space Grotesk', sans-serif;
-    font-weight: 600;
-    font-size: 22px;
-    letter-spacing: 0.18em;
-    color: var(--ink-2);
-    background: var(--gold-light);
-    padding: 10px 22px;
+    display: block;
     border-radius: 10px;
     box-shadow: 0 8px 18px rgba(0,0,0,0.25);
   }
@@ -277,12 +271,12 @@
 
   <a class="cta" id="ctaLink" href="#" target="_blank" rel="noopener">
     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 16l4.586-4.586a2 2 0 0 1 2.828 0L16 16m-2-2 1.586-1.586a2 2 0 0 1 2.828 0L20 14M14 8h.01M6 20h12a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2z"/></svg>
-    Découvrir et accéder à vos photos
+    Découvrir et accéder aux photos
   </a>
 
   <div class="code-block" style="margin-top: 22px;">
     <div class="code-label">Code d'accès</div>
-    <div class="code-value" id="accessCode"></div>
+    <img class="code-value" id="accessCode" alt="Code d'accès" src="data:image/png;base64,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">
   </div>
 
   <div class="divider"></div>
@@ -294,7 +288,7 @@
 
   <a class="cta secondary" id="ctaLinkAlbum" href="#" target="_blank" rel="noopener">
     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 16l4.586-4.586a2 2 0 0 1 2.828 0L16 16m-2-2 1.586-1.586a2 2 0 0 1 2.828 0L20 14M14 8h.01M6 20h12a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2z"/></svg>
-    Ajouter mes photos sur l'album photo
+    Ajouter mes photos sur Google Photos
   </a>
 
   <div class="footer-note" id="footerNote"></div>
@@ -312,7 +306,7 @@
     // Lien de l'espace client du photographe
     photographerUrl: "https://www.aurelienmae.com/acces-client",
     // Code d'accès communiqué par le photographe
-    accessCode: "4bCeNK",
+    accessCode: "LOVE XX",
     // Lien de l'album Google Photos partagé entre invités
     albumUrl: "https://photos.app.goo.gl/F8fvwW3prCruE7Ju5"
   };
@@ -324,12 +318,9 @@
   document.getElementById('meta').textContent = `${CONFIG.date} — ${CONFIG.location}`;
   document.getElementById('ctaLink').href = CONFIG.photographerUrl;
   document.getElementById('ctaLinkAlbum').href = CONFIG.albumUrl;
-  document.getElementById('accessCode').textContent = CONFIG.accessCode;
   document.getElementById('footerNote').textContent =
     'Merci de faire partie de cette journée. Vos photos comptent autant que celles du photographe.';
 </script>
 
 </body>
 </html>
-
-
